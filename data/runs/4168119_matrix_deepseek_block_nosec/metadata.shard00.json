@@ -1,0 +1,26 @@
+{
+  "timestamp_utc": "2026-09-06T15:34:21.441053+00:00",
+  "python_version": "3.12.14",
+  "torch_version": "2.13.0",
+  "transformers_version": "5.16.1",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "gpu_count": 1,
+  "config_name": "matrix_deepseek_block_nosec",
+  "config_hash": "db58763d",
+  "model_name": "deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct",
+  "model_revision": "e434a23f91ba5b4923cf6c9d9a238eb4a08e3a11",
+  "benchmark_hash": "b9c0119fbd96e5d4f55a6e034053cb1b9cf26354cc3cf0a3ad82acc95c7328a2",
+  "task_count": 119,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "shard": 0,
+  "num_shards": 4,
+  "duration_seconds": 5571.2,
+  "pipeline_runs_generated": 90,
+  "work_units_assigned": 90,
+  "stopped_early": false,
+  "seconds_per_pipeline_run": 61.9
+}

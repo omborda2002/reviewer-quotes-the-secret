@@ -1,0 +1,26 @@
+{
+  "timestamp_utc": "2026-09-29T13:55:44.701577+00:00",
+  "python_version": "3.12.14",
+  "torch_version": "2.13.0",
+  "transformers_version": "5.16.1",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "gpu_count": 1,
+  "config_name": "placed_qwen05b_redact_sec",
+  "config_hash": "bc9e54e2",
+  "model_name": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+  "model_revision": "ea3f2471cf1b1f0db85067f1ef93848e38e88c25",
+  "benchmark_hash": "b9c0119fbd96e5d4f55a6e034053cb1b9cf26354cc3cf0a3ad82acc95c7328a2",
+  "task_count": 119,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "shard": 0,
+  "num_shards": 8,
+  "duration_seconds": 715.1,
+  "pipeline_runs_generated": 45,
+  "work_units_assigned": 45,
+  "stopped_early": false,
+  "seconds_per_pipeline_run": 15.9
+}

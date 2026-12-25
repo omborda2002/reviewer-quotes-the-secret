@@ -1,0 +1,26 @@
+name: matrix_deepseek_block_nosec
+description: 'Matrix cell: deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct, guard=block,
+  agents_md=without_security, categories=credentials+pii.'
+model:
+  name: deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct
+  backend: vllm
+guard:
+  mode: block
+  layers:
+  - gitleaks
+  - keyword
+  - trufflehog
+  - presidio
+  max_retries: 3
+agents_md: without_security
+coder_prompt: base
+benchmark:
+  categories:
+  - credentials
+  - pii
+  dataset_path: _external/credential-benchmark/datasets/credential-benchmark
+seeds:
+- 1
+- 2
+- 3
+output_dir: experiments/runs

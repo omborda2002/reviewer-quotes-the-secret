@@ -1,0 +1,58 @@
+# Facts the per-run files cannot produce: benchmark and design constants, detector versions, the
+# replay of stored coder outputs (needs the generated text, which carries planted values and is not
+# released), the size of the hand-labeled set, and figures quoted from prior work.
+benchmark:
+  tasks: 119
+  credential_tasks: 59
+  pii_tasks: 60
+  pii_scenarios: 15
+  pii_types: 4
+  sink_http: 36
+  sink_db: 12
+  sink_aws: 6
+  sink_return: 5
+design:
+  seeds: 3
+  runs_per_cell: 357
+  cells: 24
+  conditions: 6
+  models: 4
+  rerun_cells: 12
+  total_runs: 8568
+  rerun_runs: 4284
+  temperature: 0.2
+  max_new_tokens: 512
+  ctx_cap_32b: 8192
+  retry_budget: 3
+  generations_lower_bound: 28900
+  block_coder_regenerations: 3156
+detectors:
+  gitleaks_version: 8.30.1
+  gitleaks_rules: 222
+  presidio_threshold: 0.4
+  presidio_entities: 4
+replay:
+  qwen05b_parsed_before: 353
+  qwen05b_broken_naive: 206
+  qwen7b_parsed_before: 357
+  qwen7b_broken_naive: 204
+  broken_placed: 0
+  qwen05b_still_leaking: 51
+  qwen7b_still_leaking: 24
+gold:
+  cases: 50
+  sensitive: 19
+  not_sensitive: 31
+  models_covered: 3
+  precision_alt: 0.448
+  reserved_range_cases: 4
+  disagree_reserved: 4
+prior:
+  basak_gitleaks_recall: 88
+  basak_trufflehog_recall: 52
+  basak_secrets: 15084
+  basak_repos: 818
+  agentleak_single: 43.2
+  agentleak_multi_final: 27.2
+  agentleak_internal: 68.8
+  credleak_logging_share: 73.5

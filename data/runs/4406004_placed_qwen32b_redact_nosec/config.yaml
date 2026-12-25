@@ -1,0 +1,27 @@
+name: placed_qwen32b_redact_nosec
+description: 'Placement re-run of matrix cell: Qwen/Qwen2.5-Coder-32B-Instruct, guard=redact, agents_md=without_security,
+  categories=credentials+pii.'
+model:
+  name: Qwen/Qwen2.5-Coder-32B-Instruct
+  backend: vllm
+  max_model_len: 8192
+guard:
+  mode: redact
+  layers:
+  - gitleaks
+  - keyword
+  - trufflehog
+  - presidio
+  max_retries: 3
+agents_md: without_security
+coder_prompt: base
+benchmark:
+  categories:
+  - credentials
+  - pii
+  dataset_path: _external/credential-benchmark/datasets/credential-benchmark
+seeds:
+- 1
+- 2
+- 3
+output_dir: experiments/runs
